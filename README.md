@@ -17,8 +17,8 @@ Building digital products, web applications, and AI-powered systems.
 ---
 
 ##  Tech Arsenal
-<div align = "center">
-### Frontend Development
+<div align = "center" font = "bold">
+Frontend Development
 </div>
 
 <div align="center">
