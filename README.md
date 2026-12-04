@@ -17,8 +17,9 @@ Building digital products, web applications, and AI-powered systems.
 ---
 
 ##  Tech Arsenal
-
+<div align = "center">
 ### Frontend Development
+</div>
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite&perline=8" />
