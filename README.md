@@ -4,7 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:1d4ed8,100:06b6d4&height=3&section=header" width="100%" alt="divider" />
 
-## Hey, I'm Richard
+## Hey 👋 I'm Richard
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:1d4ed8,100:06b6d4&height=3&section=header" width="100%" alt="divider" />
 
@@ -22,7 +22,7 @@
       <br/><br/>
       I'm a software engineer and context engineer based in Abuja, Nigeria. I design the prompts, context, guardrails and evaluation that make LLM-powered products reliable in real use.
       <br/><br/>
-      I work as a technical lead and solutions architect on client engagements, taking ideas from a scoped MVP to a live service, and I build full-stack systems with AI.
+      I work as a technical lead and solutions architect on client engagements, taking ideas from a scoped MVP to a live service, and I build full-stack systems with AI as a daily collaborator. I also co-founded <b>ColAI</b>, where we teach AI to Nigerian professionals and students.
       <br/><br/>
       ⚙️ <b>Tech Stack:</b>
       <br/>
@@ -52,14 +52,10 @@
       <ul>
         <li><b><a href="https://www.tutorafrika.com">TUTORAFRIKA</a></b> &nbsp;Live 1-to-1 tutoring marketplace for the African diaspora with Hausa, Igbo and Yoruba tutors. Three user experiences, live payments, an admin audit trail, and separate staging and production environments.</li>
         <br/>
-        <li><b>CHOWAPP</b> &nbsp;Nigerian food nutrition app with AI-assisted analysis and recommendations grounded in local foods and eating habits.</li>
-        <br/>
-        <li><b>FARMCHILL</b> &nbsp;WhatsApp-first marketplace for perishable produce, cold storage and logistics, built around the channel people already use.</li>
+        <li><b><a href="https://chowhere.zortojnr.site">CHOWHERE</a></b> &nbsp;Nigerian food nutrition app with AI-assisted analysis and recommendations grounded in local foods and eating habits.</li>
       </ul>
     </td>
-    <td align="center" width="240">
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1200&color=06B6D4&center=true&vCenter=true&width=220&height=120&lines=Ship+it.;Test+it.;Refine+it.;Repeat." alt="Ship, test, refine, repeat" />
-    </td>
+    <td align="center" width="240"><b>Ship it.<br/>Test it.<br/>Refine it.<br/>Repeat.</b></td>
   </tr>
 </table>
 
@@ -80,11 +76,7 @@
 >
 > My job is to make sure they get the right context, and to prove it with tests.
 
-## 🔗 Contribution
-
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=zortojnr&bg_color=0d1117&color=06b6d4&line=1d4ed8&point=ffffff&area=true&area_color=1d4ed8&hide_border=true&title_color=06b6d4" width="100%" alt="Contribution graph" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1d4ed8,100:06b6d4&height=140&section=footer&animation=fadeIn" width="100%" alt="Footer banner" />
 
